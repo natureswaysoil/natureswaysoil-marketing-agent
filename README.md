@@ -1,6 +1,6 @@
 # Nature's Way Soil Marketing Agent
 
-Automatic catalog rotation with liquid bone meal featured in alternating slots, plus an approval queue for manual drafts.
+Automatic catalog rotation with liquid bone meal featured in about 35% of slots (7 of every 20), plus an approval queue for manual drafts.
 
 - Fourteen product families from the reviewed website catalog, with product-specific links and images.
 - Five existing video posting windows: 8 AM, 11 AM, 2 PM, 5 PM and 8 PM Eastern.
